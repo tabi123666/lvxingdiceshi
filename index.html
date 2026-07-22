@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>城市旅游推荐测试</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div id="welcome-page" class="page active">
+            <div class="welcome-content">
+                <div class="logo">✈️</div>
+                <h1>探索你的旅行人格</h1>
+                <p>通过20道题的直觉测试，发现最适合你的中国城市</p>
+                <p class="hint">选择你内心最真实的想法，不要思考太久哦~</p>
+                <button id="start-btn" class="btn btn-primary">开始测试</button>
+            </div>
+        </div>
+
+        <div id="quiz-page" class="page">
+            <div class="quiz-header">
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <div class="question-counter">
+                    <span id="current-question">1</span> / <span id="total-questions">20</span>
+                </div>
+            </div>
+            <div class="quiz-content">
+                <h2 id="question-text" class="question-text"></h2>
+                <div id="options-container" class="options-container"></div>
+                <div class="quiz-nav">
+                    <button id="prev-btn" class="btn-back">← 上一题</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="result-page" class="page">
+            <div class="result-content">
+                <h2>🎉 你的旅行人格</h2>
+                <div id="personality-tags" class="personality-tags"></div>
+                
+                <div id="radar-chart" class="radar-chart">
+                    <svg viewBox="0 0 400 400"></svg>
+                </div>
+
+                <div class="city-card" id="city-card">
+                    <h3>🏙️ 最适合你的城市是</h3>
+                    <div class="city-name" id="recommended-city"></div>
+                    <div class="match-score" id="match-score"></div>
+                    <div class="city-tags" id="city-tags"></div>
+                </div>
+
+                <div class="match-reason-section">
+                    <h3>💡 为什么是这座城市</h3>
+                    <p id="match-reason" class="match-reason"></p>
+                </div>
+
+                <div class="attractions-section">
+                    <h3>🌟 推荐景点</h3>
+                    <div id="attractions-list" class="attractions-list"></div>
+                </div>
+
+                <div class="similar-section">
+                    <h3>🧭 你可能也会喜欢</h3>
+                    <div id="similar-list" class="similar-list"></div>
+                </div>
+
+                <button id="restart-btn" class="btn btn-secondary">再测一次</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
